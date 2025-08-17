@@ -1,0 +1,33 @@
+
+.row{
+    height: 100vh;
+    /* background: #000; */
+    background: rgb(196, 147, 147);
+    width: 100%;
+
+}
+.sidebar.col-lg-3{
+    background: #E43636;
+    
+    
+}
+
+.sidebar{
+   
+    padding-top: 10rem;
+    
+}
+.main-content{
+     overflow-y: auto;
+  
+    height: 100vh;
+}
+.welcome{
+    text-align: center;
+    color: white;
+    /* margin-top: 2rem; */
+    background: #000;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+padding: 1.5rem ;
+
+}

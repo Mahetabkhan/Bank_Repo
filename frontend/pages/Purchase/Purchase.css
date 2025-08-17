@@ -1,0 +1,15 @@
+.purchase-form{
+   
+    width: 100%;
+}
+.purchase-form{
+width: 60%;
+}
+button{
+    margin-bottom: 1rem;
+    width: 100%;
+}
+label{
+    font-size: 1.5rem;
+    color: #000;
+}

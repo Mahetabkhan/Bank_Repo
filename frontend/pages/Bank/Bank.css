@@ -1,0 +1,12 @@
+.mybtn{
+    width: 20rem;
+    padding: 1.5rem 1rem;
+}
+.account-input{
+    width: 40rem;
+ padding: 1.5rem 2rem;
+}
+.input-control input::placeholder{
+    padding-left: 2rem;
+    font-size: 1.5rem;
+}

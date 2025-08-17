@@ -1,0 +1,19 @@
+.customers{
+    width: 100%;
+    display: grid;
+    /* border: 1px solid red; */
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-evenly;
+    grid-auto-rows: 1fr;
+    gap: 20px;
+    font-size: 1.5rem;
+}
+
+.searching{
+    display: flex;
+    justify-content: right;
+    width: 90%;
+    margin: auto;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
